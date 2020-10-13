@@ -1,16 +1,15 @@
-## #Holey-Weave
-
+## #Poka dot
 movment
 -mouse pionter movement for the player
 
 ### obstical
--Bars come from the top of the canvas with holes in each bar
+-Objects that are flying around everywhere varying of size
 
 ### scoring 
--1 point gainded for every bar hole you go through
+-1 point gainded for every ball smaller than you. that you comsume
 
 ### lives
--a total of 3 lives
+- 1 life
 
 ### levels
--the speed of the bars will encrease every 5 points
+-the size of the balls increase
